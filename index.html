@@ -163,6 +163,40 @@
             .summary-section { gap: 18px; }
             .bullet-points { flex-basis: 70%; }
         }
+
+        .abstract-details {
+            margin-top: 8px;
+        }
+
+        .abstract-details > summary {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border: 1px solid #005A51;
+            border-radius: 4px;
+            color: #005A51;
+            background: #fff;
+            font-size: 0.9rem;
+            font-weight: bold;
+            cursor: pointer;
+            list-style: none;
+        }
+
+        .abstract-details > summary::-webkit-details-marker { display: none; }
+        .abstract-details > summary::before { content: "+"; }
+        .abstract-details[open] > summary::before { content: "−"; }
+        .abstract-details > summary:hover { background-color: #edf5f4; }
+        .abstract-details > summary:focus-visible { outline: 2px solid #005A51; outline-offset: 3px; }
+        .abstract-details > summary .hide-abstract { display: none; }
+        .abstract-details[open] > summary .show-abstract { display: none; }
+        .abstract-details[open] > summary .hide-abstract { display: inline; }
+        .abstract-details > p {
+            margin: 10px 0 0;
+            color: #333;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
     </style>
 </head>
 <body>
@@ -189,6 +223,10 @@
                             <li>Theory and laboratory experiments: Do news impact beliefs if they contain no new information, but only interpretations of publicly available data? How do people value such news relative to new information?</li>
 						</ul>
                     </div>
+                    <details class="abstract-details">
+                        <summary><span class="show-abstract">Show abstract</span><span class="hide-abstract">Hide abstract</span></summary>
+                        <p>We study if and why people demand interpretations of data, i.e. messages that reframe known facts. We propose a simple theoretical framework of the impact of interpretations on belief formation and the demand for such interpretations. In a series of online experiments, we find that interpretations exert a strong influence on subjective beliefs, and that many subjects explicitly demand interpretations even if it comes at a cost. Moreover, this behavior is more common among subjects who are less confident in their prior belief, which highlights the vulnerability of people to interpretive framing in e.g. financial markets, betting and political discourse.</p>
+                    </details>
                 </div>
                 <div class="paper">
                     <div class="paper-title">Tempted by AI: Skill formation, present bias, and performance standards (with <a target="_blank" rel="noopener noreferrer" href="https://sites.google.com/view/piazolo/david">David Piazolo</a>)</div>
@@ -198,6 +236,10 @@
                             <li>Theory: Which individual characteristics determine the choice of delegating ability-forming tasks to AI?</li>
                         </ul>
                     </div>
+                    <details class="abstract-details">
+                        <summary><span class="show-abstract">Show abstract</span><span class="hide-abstract">Hide abstract</span></summary>
+                        <p>We develop a dynamic model of skill formation with generative AI and performance standards. Agents invest effort in two periods before their output is assessed. In the second period, they can use AI to make their own effort more productive or fully delegate the assessed task. Tighter standards can induce delegation, undermining their role as a commitment device. Lower ability and stronger present bias makes delegation more attractive, and naive agents may delegate unexpectedly. However, when ability is intrinsically valued and ability formation exhibits dynamic complementarities, supportive AI can increase learning, even among naive present-biased agents.</p>
+                    </details>
                 </div>
                 <div class="paper">
 			        <div class="paper-title">Methodological Norms and Research Bias (with <a target="_blank" rel="noopener noreferrer" href="https://sites.google.com/view/clement-staner/home">Clément Staner</a>)</div>
@@ -207,6 +249,10 @@
                             <li>Theory: Can scientific results be unbiased if researchers have a preference for commonly used specifications?</li>
 						</ul>
                     </div>
+                    <details class="abstract-details">
+                        <summary><span class="show-abstract">Show abstract</span><span class="hide-abstract">Hide abstract</span></summary>
+                        <p>Policy-relevant scientific conclusions often depend on which specification researchers choose. We model these choices as responding to empirical fit, researchers’ goals, and a preference for commonly used specifications. Because researchers’ choices collectively determine which specifications are common, specification use is determined in equilibrium. We show that researchers’ preference for commonly used specifications can sustain biased methodological conventions. We study two policy interventions in research practice: pre-analysis plans that fix analyses before outcome data are observed, and revisions to methodological standards that rule out analyses shown to be biased. We show that either intervention can backfire, increasing the bias of the average reported estimate through equilibrium adjustments. We then establish conditions under which combining these two interventions controls bias in every resulting equilibrium and how their combination can eliminate mean bias in randomized experiments.</p>
+                    </details>
                 </div>
                 <div class="paper">
 				<div class="paper-title">Coopetition with Heterogeneous Incentives (with Jasper Hübsch)</div>
@@ -216,6 +262,10 @@
                             <li>Theory and observational data: How do players with different incentives select into, and contribute effort in, cooperative situations with competitors (like research joint ventures)?</li>
 						</ul>
                     </div>
+                    <details class="abstract-details">
+                        <summary><span class="show-abstract">Show abstract</span><span class="hide-abstract">Hide abstract</span></summary>
+                        <p>We study how performance pressure changes selection into and bargaining positions within coopetitive projects, such as joint ventures or multi-authored academic projects. Players select into a prestigious or an attainable project, then engage in a public goods game (stage 1) before competing for the prize with their remaining assets (stage 2). At equal endowments, a player that receives utility already upon finishing either project invests more in the first stage and wins less in the second. Such players are also more likely to select into the attainable project under the unique reward schedule chosen by an organizer who maximizes a weighted sum of total effort provision across projects. We present evidence using relegation pressure in professional cycling: Riders of teams near the license cutoff for the sport's highest division field relatively stronger lineups in lower-tier stage races and win surviving breakaways less often.</p>
+                    </details>
                 </div>
 			</div>
 
@@ -231,6 +281,10 @@
 		                        <li>Theory and observational data: How do characteristics of competing groups impact cooperation within groups? Applications in industrial organisation. Empirical analyses using data from road cycling races.</li>
 		                    </ul>     
 		                </div>
+                    <details class="abstract-details">
+                        <summary><span class="show-abstract">Show abstract</span><span class="hide-abstract">Hide abstract</span></summary>
+                        <p>We study competition between two groups of individuals with team affiliations, where each group solves a coopetition problem to outperform the other group. Our analysis suggests the presence of a strategic benefit of diversification that goes beyond merely reducing outcome uncertainty. We outline applications in industrial and workplace organization and provide a detailed model of road cycling races, which naturally feature this strategic setup. We find that asymmetric groups tend to cooperate better. Also, having team members in two competing groups is beneficial for a team, as it increases free-riding opportunities in both groups. By analyzing data from over 40 seasons of professional road cycling races, we find empirical evidence in favor of these results. In particular, having a teammate in a group behind positively impacts win probability.</p>
+                    </details>
 		            </div>
 		
 		            <div class="paper">
@@ -242,6 +296,10 @@
 		                        <li>I prove that asymptotically, the complete bipartite graph with 2n vertices can be partitioned into n copies of any tree with n edges. </li>
 				    		</ul>
 		                </div>
+                    <details class="abstract-details">
+                        <summary><span class="show-abstract">Show abstract</span><span class="hide-abstract">Hide abstract</span></summary>
+                        <p>A subgraph of an edge-coloured graph is called rainbow if all of its edges have distinct colours. An edge-colouring is called locally <i>k</i>-bounded if each vertex is incident with at most <i>k</i> edges of the same colour. Recently, Montgomery, Pokrovskiy and Sudakov showed that for large <i>n</i>, a certain locally 2-bounded edge-colouring of the complete graph <i>K</i><sub>2<i>n</i>+1</sub> contains a rainbow copy of any tree with <i>n</i> edges, thereby resolving a long-standing conjecture by Ringel: For large <i>n</i>, <i>K</i><sub>2<i>n</i>+1</sub> can be decomposed into copies of any tree with <i>n</i> edges. In this paper, we employ their methods to show that any locally <i>k</i>-bounded edge-colouring of the complete bipartite graph <i>K</i><sub><i>n</i>,<i>n</i></sub> contains a rainbow copy of any tree <i>T</i> with (1 − <i>o</i>(1))<i>n</i>/<i>k</i> edges. We show that this implies that every tree with <i>n</i> edges packs at least <i>n</i> times into <i>K</i><sub><i>n</i>+<i>o</i>(1),<i>n</i>+<i>o</i>(1)</sub>. We conjecture that for large <i>n</i>, <i>K</i><sub><i>n</i>,<i>n</i></sub> can be decomposed into <i>n</i> copies of any tree with <i>n</i> edges.</p>
+                    </details>
 		            </div>
 		        </div>
 
